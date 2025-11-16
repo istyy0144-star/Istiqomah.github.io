@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Istiqomah | Portofolio</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Istiqomah</div>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle">&#9776;</div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="section home-section">
+      <div class="profile-container">
+        <img src="profile.jpg" alt="Foto Istiqomah" class="profile-photo"/>
+        <h1 class="profile-name">Istiqomah</h1>
+        <p class="profile-desc">Mahasiswa Sistem Informasi di Universitas Komputama. Penggemar pemrograman & hobi ngoding. Selalu siap menjelajah dunia teknologi!</p>
+        <a href="cv-istiqomah.pdf" class="btn-cv" download>Download CV</a>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <h2>About Me</h2>
+      <p>
+        Halo! Nama saya Istiqomah, mahasiswa aktif di jurusan Sistem Informasi UMIKMA, dengan ketertarikan mendalam pada pengembangan perangkat lunak dan teknologi terkini. Saya percaya bahwa pemrograman adalah seni yang bisa mengubah dunia menjadi lebih baik.
+      </p>
+    </section>
+
+    <section id="skills" class="section skills-section">
+      <h2>Skills</h2>
+      <div class="skill">
+        <span>HTML</span>
+        <div class="progress-bar"><div class="progress html"></div></div>
+      </div>
+      <div class="skill">
+        <span>CSS</span>
+        <div class="progress-bar"><div class="progress css"></div></div>
+      </div>
+      <div class="skill">
+        <span>JavaScript</span>
+        <div class="progress-bar"><div class="progress js"></div></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects-section">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-bg"></div>
+          <h3>Portfolio Website</h3>
+          <p>Website portofolio pribadi responsif dengan tema dark mode dan animasi elegan.</p>
+          <a href="#" target="_blank" class="project-link">View Project</a>
+        </div>
+        <div class="project-card">
+          <div class="project-bg"></div>
+          <h3>Task Tracker App</h3>
+          <p>Aplikasi untuk membantu pengguna melacak tugas harian dengan progres visual.</p>
+          <a href="#" class="project-link" target="_blank">View Project</a>
+        </div>
+        <div class="project-card">
+          <div class="project-bg"></div>
+          <h3>UMIKMA Info Hub</h3>
+          <p>Platform informasi kampus terbaru untuk mahasiswa Universitas Komputama.</p>
+          <a href="#" class="project-link" target="_blank">View Project</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <h2>Contact</h2>
+      <form class="contact-form" autocomplete="off" onsubmit="return false;">
+        <input type="text" placeholder="Nama" required/>
+        <input type="email" placeholder="Email" required/>
+        <textarea placeholder="Pesan" rows="4" required></textarea>
+        <button type="submit">Kirim Pesan</button>
+        <small class="form-msg"></small>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="social-links">
+        <a href="https://instagram.com/" target="_blank" aria-label="Instagram"><img src="icon-instagram.svg" alt="Instagram"/></a>
+        <a href="https://github.com/" target="_blank" aria-label="GitHub"><img src="icon-github.svg" alt="GitHub"/></a>
+        <a href="mailto:istiqomah@email.com" aria-label="Email"><img src="icon-email.svg" alt="Email"/></a>
+      </div>
+      <p>&copy; 2025 Istiqomah. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

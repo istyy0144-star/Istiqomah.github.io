@@ -1,0 +1,66 @@
+document.addEventListener('DOMContentLoaded', () => {
+  // Navigation active state & mobile menu
+  const navLinks = document.querySelectorAll('.nav-links a');
+  navLinks.forEach(link =>
+    link.addEventListener('click', function() {
+      navLinks.forEach(l=>l.classList.remove('active'));
+      this.classList.add('active');
+      if(window.innerWidth < 561) document.querySelector('.nav-links').classList.remove('open');
+    })
+  );
+
+  // Hamburger menu for mobile
+  const navToggle = document.getElementById('navToggle');
+  if(navToggle) {
+    navToggle.onclick = () => {
+      document.querySelector('.nav-links').classList.toggle('open');
+    };
+  }
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      if(document.querySelector(this.getAttribute('href'))) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      }
+    });
+  });
+
+  // Run skill progress animation on scroll
+  let skillsSection = document.querySelector('.skills-section');
+  let progressDone = false;
+  function animateProgress() {
+    if(progressDone) return;
+    let rect = skillsSection.getBoundingClientRect();
+    if(rect.top <= window.innerHeight * 0.85) {
+      document.querySelector('.progress.html').style.width = '92%';
+      document.querySelector('.progress.css').style.width = '88%';
+      document.querySelector('.progress.js').style.width = '75%';
+      progressDone = true;
+    }
+  }
+  animateProgress();
+  window.addEventListener('scroll', animateProgress);
+
+  // Kontak form: fake submit
+  const form = document.querySelector('.contact-form');
+  const msg = document.querySelector('.form-msg');
+  if(form) {
+    form.onsubmit = function() {
+      msg.innerText = "Terima kasih, pesan Anda telah terkirim!";
+      msg.style.display = "block";
+      setTimeout(()=>{ msg.style.display="none"; }, 3400);
+      form.reset();
+    };
+  }
+});
+
+// Optional: Fallback in case profile image or icons not loaded
+document.querySelectorAll('img').forEach(img=>{
+  img.onerror = function(){
+    this.style.display = "none";
+  }
+});

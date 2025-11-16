@@ -1,0 +1,33 @@
+# Website Portofolio Pribadi - Istiqomah
+
+Website portofolio dark mode modern untuk Istiqomah, mahasiswa Sistem Informasi Universitas Komputama (UMIKMA). Dibangun dengan HTML, CSS, dan JavaScript.
+
+## Fitur
+- Mode gelap dengan warna utama hitam keabu-abuan dan aksen biru/ungu neon.
+- Foto profil, nama, deskripsi singkat di halaman utama.
+- Navigasi ke About, Skills, Projects, dan Contact.
+- Animasi elegan, efek hover futuristik, dan font Poppins / Roboto.
+- Progress bar animasi pada skill HTML, CSS, dan JavaScript.
+- Kartu project interaktif dengan hover.
+- Tombol Download CV.
+- Tautan media sosial di footer.
+- Responsive, nyaman di segala perangkat.
+
+## Strukur File
+- `index.html` : Halaman utama
+- `styles.css` : Style utama
+- `script.js`  : Efek interaktif & animasi
+- `profile.jpg`: Foto profil (upload sendiri)
+- `cv-istiqomah.pdf`: CV Istiqomah (upload sendiri)
+- `icon-instagram.svg`, `icon-github.svg`, `icon-email.svg`: Ikon media sosial SVG (upload sendiri)
+
+## Cara Menjalankan
+1. **Upload** semua file ke satu folder (web server, atau localhost).
+2. Ganti gambar & link CV sesuai profil Anda.
+3. Buka `index.html` di browser.
+
+---
+
+Tampilan modern, interaktif, dan cocok untuk portofolio mahasiswa maupun profesional muda!
+
+```
